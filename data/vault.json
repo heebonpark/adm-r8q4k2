@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "alg": "AES-256-GCM",
+  "kdf": "PBKDF2-SHA256",
+  "iter": 310000,
+  "salt": "ZF8oGPm4WqImGAI8DAQGyg==",
+  "verify": {
+    "iv": "J8oBn80QCKpfZjHD",
+    "ct": "4LbTHA+5mrrJhn+abrXJ6a9/jlvTffsYKPUkPrmjgTqe15o="
+  },
+  "docCount": 4
+}
